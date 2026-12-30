@@ -41,11 +41,11 @@
     "@actions/github": "^9.1.1"
   },
   "devDependencies": {
-    "@types/node": "^26.6.2",
+    "@types/node": "^26.6.12",
     "esbuild": "^0.28.2",
-    "oxfmt": "^0.70.0",
-    "oxlint": "^1.85.0",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
     "oxlint-tsgolint": "^7.0.2002",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
